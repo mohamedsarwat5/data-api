@@ -1,0 +1,24 @@
+{
+  "data": [
+    { "id": 1, "title": "Languista", "des": "User Research & Mobile App", "img": "https://i.postimg.cc/1RkYQntF/ling.png", "url": "https://www.behance.net/gallery/180166455/Linguista-Design-Thinking" },
+    { "id": 2, "title": "Brainy Academy", "des": "courses - Mobile App", "img": "https://i.postimg.cc/FHMKbxsR/brain.png", "url": "https://www.behance.net/gallery/170611369/Brainy-Academy" },
+    { "id": 3, "title": "Style Haven", "des": "Furniture-Landing Page", "img": "https://i.postimg.cc/C5Bt4bKh/landing.png", "url": "https://www.behance.net/gallery/183187629/style-Haven-Landing-page" },
+    { "id": 4, "title": "Dream Trips", "des": "Travel Agency - Landing Page", "img": "https://i.postimg.cc/KvMtRkmm/dream.png", "url": "https://www.behance.net/gallery/180595399/Dream-Trips-Landing-Page" },
+    { "id": 5, "title": "Petty", "des": "Pet Grooming - Landing Page", "img": "https://i.postimg.cc/VLmbL7ZW/petty.png", "url": "https://www.behance.net/gallery/177710469/Petty-Responsive-Design" },
+    { "id": 6, "title": "Covery", "des": "Mobile App", "img": "https://i.postimg.cc/hjnKbYdC/covery.png", "url": "https://www.behance.net/gallery/163508755/Covery-Mobile-App" },
+    { "id": 7, "title": "Cricley", "des": "Dashboard - Website", "img": "https://i.postimg.cc/j5MBw3Qn/dash.png", "url": "https://www.behance.net/gallery/171410159/Cricley-Dashboard" },
+    { "id": 8, "title": "Foodi", "des": "Food - Website", "img": "https://i.postimg.cc/qRFjHPxw/dash2.png", "url": "https://www.behance.net/gallery/171343505/Dashboard" },
+    { "id": 9, "title": "ECO", "des": "Case Study", "img": "https://i.postimg.cc/dVBMc0k9/eco.png", "url": "https://www.behance.net/gallery/173007373/ECO-Case-Study" },
+    { "id": 10, "title": "Foodi", "des": "Food - Mobile App", "img": "https://i.postimg.cc/PqRRdvt1/food.png", "url": "https://www.behance.net/gallery/163508497/Foodi-Mobile-App" },
+    { "id": 11, "title": "Foodie", "des": "Food - Mobile App", "img": "https://i.postimg.cc/wTQ47Gqq/foodi.png", "url": "https://www.behance.net/gallery/176027507/Foodie" },
+    { "id": 12, "title": "Sweety", "des": "Sweet - Mobile App", "img": "https://i.postimg.cc/3wdtfrgN/sweety.png", "url": "https://www.behance.net/gallery/170608811/Sweety" },
+    { "id": 13, "title": "Style On", "des": "Mobile App", "img": "https://i.postimg.cc/pXRqbJDg/style.png", "url": "https://www.behance.net/gallery/163509241/StyleOn-app" },
+    { "id": 14, "title": "Medi Scan", "des": "Dashboard", "img": "https://i.postimg.cc/c1MBmtVT/scan.png", "url": "https://www.behance.net/gallery/181769879/MediScan-Dashboard" },
+    { "id": 15, "title": "Sales Tracker", "des": "Dashboard", "img": "https://i.postimg.cc/y8WhsQWr/sales.png", "url": "https://www.behance.net/gallery/179934397/Sales-Tracker-Dashboard" },
+    { "id": 16, "title": "Qutopia", "des": "UX Research Study", "img": "https://i.postimg.cc/2yzvJTPG/Qutopia.png", "url": "https://www.behance.net/gallery/177056501/Qutopia-A-UX-Research-Study" },
+    { "id": 17, "title": "Petso", "des": "Landing Page", "img": "https://i.postimg.cc/y6P094Zb/pesto.png", "url": "https://www.behance.net/gallery/173162677/Petso" },
+    { "id": 18, "title": "Personal Portofolio", "des": "Website", "img": "https://i.postimg.cc/DywLPjQy/personal.png", "url": "https://www.behance.net/gallery/172955785/Personal-Website" },
+    { "id": 19, "title": "Otakudo", "des": "Anime UX research - case study", "img": "https://i.postimg.cc/rsndHTGy/Otakudo.png", "url": "https://www.behance.net/gallery/177982821/Otakudo-Anime-UX-research-case-study" },
+    { "id": 20, "title": "Perception Lap", "des": "Mobile App", "img": "https://i.postimg.cc/vHCTx33K/lap.png", "url": "https://www.behance.net/gallery/169487515/Perception-Lap" }
+  ]
+}
